@@ -1,13 +1,13 @@
 {
-  "name": "La Cabinita",
-  "short_name": "La Cabinita",
+  "name": "Mi Cabina",
+  "short_name": "Mi Cabina",
   "description": "Cabina de fotos para nuestros eventos, lista para imprimir en la Canon Selphy.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#E6ECF5",
-  "theme_color": "#E6ECF5",
+  "background_color": "#FFF6F1",
+  "theme_color": "#FFF6F1",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
